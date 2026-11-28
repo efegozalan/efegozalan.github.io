@@ -2073,6 +2073,56 @@ I learned the basic parts of a Java class, including instance variables, constru
 
 This section helped me understand how Java classes are designed and why good program design is important.
 ---
+# R_U3_P2 RUNESTONE
+
+## Topics
+
+- 3.5 Methods: How to Write Them
+- 3.6 Methods: Passing and Returning References of an Object
+- 3.7 Class (static) Variables and Methods
+
+## Main Ideas
+
+In this section, I learned how to write methods, work with object references, and use static variables and methods.
+
+- Getter methods return values from private instance variables.
+- Setter methods change instance variables.
+- Methods can take parameters and return values.
+- Objects can be passed as arguments and returned from methods.
+- A defensive copy creates a separate copy of an object.
+- Static variables and methods belong to the class.
+- All objects of a class share the same static variable.
+- final variables cannot be changed.
+  
+## Example
+
+```java
+public class Student
+{
+    private String name;
+    private static int studentCount = 0;
+
+    public Student(String name)
+    {
+        this.name = name;
+        studentCount++;
+    }
+
+    public String getName()
+    {
+        return name;
+    }
+
+    public static int getStudentCount()
+    {
+        return studentCount;
+    }
+}
+```
+
+## Reflection
+
+I learned how methods can access and change data in objects. I also learned how object references work and how static variables and methods are shared by the whole class.
 ---
 # R_U3_P3 RUNESTONE
 
