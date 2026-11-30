@@ -2168,3 +2168,43 @@ public Person(String name)
 ## Reflection
 
 I learned how scope controls where variables can be used. I also learned how `this` helps refer to the current object and its instance variables.
+---
+# Weather Station - Unit 4 Project
+
+## Files
+
+- [WeatherStation.java](WeatherStation.java)
+- [WeatherTester.java](WeatherTester.java)
+
+## Output
+
+
+Izmir
+7
+20
+-999
+-999
+23
+21.857142857142858
+25
+18
+3
+4
+true
+false
+Izmir: [23, 22, 19, 25, 25, 18, 21]
+Izmir: [21, 18, 25, 25, 19, 22, 23]
+21
+18
+0.0
+-999
+-999
+-1
+true
+true
+Izmir: []
+
+
+## What I Learned
+
+I learned how to use arrays inside a class and how to use loops to work with array values. I also learned why making a copy of an array is important instead of storing the same array reference.
