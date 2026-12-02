@@ -2208,3 +2208,36 @@ Izmir: []
 ## What I Learned
 
 I learned how to use arrays inside a class and how to use loops to work with array values. I also learned why making a copy of an array is important instead of storing the same array reference.
+
+---
+# Unit 4 - Arrays
+
+### 4.1 Arrays
+I learned how to create arrays, store multiple values, and access elements using indexes.
+
+### 4.2 Array Traversals
+I learned how to go through arrays and access their elements.
+
+### 4.3 Working with Arrays
+I practiced using arrays in programs such as Hospital Occupancy.
+
+### 4.4 Traversing Arrays
+I learned how to use traditional and enhanced for loops with arrays.
+
+Activities included:
+- Two Traversals
+- Multiples
+- Warehouse Inventory
+- Array Average
+- Coffee Shop
+
+### 4.5 Array Algorithms
+I practiced different algorithms for searching, checking, and modifying arrays.
+
+Activities included:
+- Exam Grades
+- Reverse the Playlist
+- Finding Duplicates
+
+## Reflection
+I learned how arrays work and how loops can be used to access, modify, and analyze their values.
