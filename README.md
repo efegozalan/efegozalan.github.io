@@ -2241,3 +2241,95 @@ Activities included:
 
 ## Reflection
 I learned how arrays work and how loops can be used to access, modify, and analyze their values.
+---
+# Unit 4 - Data Collections
+
+## 4.6 Arrays
+
+In this section, I practiced working with arrays and using loops to access and analyze their elements.
+
+### What I Learned
+- Creating arrays
+- Accessing elements with indexes
+- Traversing arrays
+- Using loops with arrays
+
+---
+
+## 4.7 Wrapper Classes
+
+In this section, I learned how wrapper classes work with primitive data types.
+
+### Activities
+- Gym Lifts
+- Zoo Weights
+- Order Up
+- SummerFest
+- Basketball Stats
+
+### What I Learned
+- `Integer` and `Double`
+- Autoboxing and unboxing
+- `Integer.parseInt()`
+- `Double.parseDouble()`
+- Using `null` for missing data
+
+---
+
+## 4.8 ArrayLists
+
+In this section, I learned how to create and modify ArrayLists.
+
+### Activities
+- ArrayList Methods
+- Music Playlist
+- Teacher Class List
+
+### What I Learned
+- `add()`
+- `remove()`
+- `get()`
+- `set()`
+- `size()`
+
+---
+
+## 4.9 Traversing ArrayLists
+
+In this section, I practiced traversing and modifying ArrayLists using loops and helper methods.
+
+### Activities
+- Traversing Odds
+- Helper Methods
+- Road Trip
+
+### What I Learned
+- Traversing ArrayLists
+- Removing elements safely
+- Writing helper methods
+- Storing objects in ArrayLists
+
+---
+
+## 4.10 ArrayList Algorithms
+
+In this section, I used different algorithms to search, modify, organize, and analyze data in ArrayLists.
+
+### Activities
+- Numerical ArrayList Algorithms
+- String ArrayList Algorithms
+- Data Cleanup
+- Airline Tickets
+
+### What I Learned
+- Traversing multiple lists
+- Finding and removing values
+- Removing duplicates
+- Inserting values in order
+- Comparing consecutive elements
+
+---
+
+## Reflection
+
+These sections helped me understand how arrays and ArrayLists store data and how loops and methods can be used to modify and analyze collections.
