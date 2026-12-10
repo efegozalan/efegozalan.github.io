@@ -2254,7 +2254,6 @@ In this section, I practiced working with arrays and using loops to access and a
 - Traversing arrays
 - Using loops with arrays
 
----
 
 ## 4.7 Wrapper Classes
 
@@ -2274,8 +2273,6 @@ In this section, I learned how wrapper classes work with primitive data types.
 - `Double.parseDouble()`
 - Using `null` for missing data
 
----
-
 ## 4.8 ArrayLists
 
 In this section, I learned how to create and modify ArrayLists.
@@ -2292,7 +2289,6 @@ In this section, I learned how to create and modify ArrayLists.
 - `set()`
 - `size()`
 
----
 
 ## 4.9 Traversing ArrayLists
 
@@ -2309,7 +2305,6 @@ In this section, I practiced traversing and modifying ArrayLists using loops and
 - Writing helper methods
 - Storing objects in ArrayLists
 
----
 
 ## 4.10 ArrayList Algorithms
 
@@ -2328,8 +2323,18 @@ In this section, I used different algorithms to search, modify, organize, and an
 - Inserting values in order
 - Comparing consecutive elements
 
----
-
 ## Reflection
 
 These sections helped me understand how arrays and ArrayLists store data and how loops and methods can be used to modify and analyze collections.
+
+---
+# R_U4_P1 RUNESTONE
+
+## Topics Covered
+- 4.1: Data privacy, ethical issues and algorithmic bias.
+- 4.2: Datasets and pseudocode.
+- 4.3: Array creation, indexing and accessing elements.
+- 4.4: Array traversals using for, while and enhanced for loops.
+
+## Reflection
+I learned how to create, modify and traverse arrays using different loops. I also learned about data privacy and the importance of accurate datasets.
