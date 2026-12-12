@@ -2338,3 +2338,13 @@ These sections helped me understand how arrays and ArrayLists store data and how
 
 ## Reflection
 I learned how to create, modify and traverse arrays using different loops. I also learned about data privacy and the importance of accurate datasets.
+---
+# R_U4_P2 RUNESTONE
+
+## Topics Covered
+- 4.5: Array algorithms, finding minimum and maximum values, searching, reversing and rotating arrays.
+- 4.6: Reading text files using Scanner and storing data in arrays.
+- 4.7: Wrapper classes, autoboxing, unboxing, parseInt and parseDouble methods.
+
+## Reflection
+I learned how to use array algorithms, read data from files and convert strings into numbers. I also practiced finding the maximum and average values in a dataset.
