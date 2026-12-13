@@ -2348,3 +2348,14 @@ I learned how to create, modify and traverse arrays using different loops. I als
 
 ## Reflection
 I learned how to use array algorithms, read data from files and convert strings into numbers. I also practiced finding the maximum and average values in a dataset.
+
+---
+# R_U4_P3 RUNESTONE
+
+## Topics Covered
+- 4.8: ArrayList creation and methods (add, remove, get, set, size).
+- 4.9: ArrayList traversals using for, while and enhanced for loops.
+- 4.10: ArrayList algorithms, finding maximum and minimum values, detecting duplicates, rotating and reversing lists.
+
+## Reflection
+I learned how to create and modify ArrayLists, traverse them using different loops and implement algorithms to solve problems.
