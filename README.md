@@ -2359,3 +2359,10 @@ I learned how to use array algorithms, read data from files and convert strings 
 
 ## Reflection
 I learned how to create and modify ArrayLists, traverse them using different loops and implement algorithms to solve problems.
+
+---
+# ArrayList PopQuiz FRQ – Shopping Cart
+
+
+[View Java Code](ShoppingCart_FRQ.java)
+---
