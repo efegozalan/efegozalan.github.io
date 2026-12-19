@@ -2370,3 +2370,16 @@ I learned how to create and modify ArrayLists, traverse them using different loo
 
 [View Java Code](Meeting_FRQ.java)
 
+---
+
+## 4.11 – 2D Arrays
+Creating 2D arrays and accessing rows and columns.
+
+## 4.12 – Traversing 2D Arrays
+Using nested loops, row-major and column-major traversal.
+
+## 4.13 – 2D Array Algorithms
+Finding duplicates, calculating averages, searching and modifying values.
+
+## Reflection
+I learned how to use 2D arrays in games, graphs and data analysis.
