@@ -2383,3 +2383,18 @@ Finding duplicates, calculating averages, searching and modifying values.
 
 ## Reflection
 I learned how to use 2D arrays in games, graphs and data analysis.
+---
+
+# R_U4_P4 RUNESTONE
+
+## 4.11 – 2D Array Creation and Access
+Creating 2D arrays and accessing their elements.
+
+## 4.12 – 2D Array Traversals
+Using nested loops, row-major and column-major traversal.
+
+## 4.13 – 2D Array Algorithms
+Calculating sums, finding duplicates and rotating rows.
+
+## Reflection
+I improved my understanding of 2D arrays and practiced using nested loops to solve different problems.
