@@ -2371,7 +2371,7 @@ I learned how to create and modify ArrayLists, traverse them using different loo
 [View Java Code](Meeting_FRQ.java)
 
 ---
-
+#4.11-4.12-4.13 CODEHS
 ## 4.11 – 2D Arrays
 Creating 2D arrays and accessing rows and columns.
 
@@ -2398,3 +2398,21 @@ Calculating sums, finding duplicates and rotating rows.
 
 ## Reflection
 I improved my understanding of 2D arrays and practiced using nested loops to solve different problems.
+---
+
+# R_U4_P5 RUNESTONE
+
+## 4.14 – Searching Algorithms
+Using linear and binary search to find elements.
+
+## 4.15 – Sorting Algorithms
+Sorting arrays using selection and insertion sort.
+
+## 4.16 – Recursion
+Understanding recursive calls, base cases and factorials.
+
+## 4.17 – Recursive Searching and Sorting
+Using recursive binary search and merge sort.
+
+## Reflection
+I learned different searching and sorting algorithms and how recursion works.
