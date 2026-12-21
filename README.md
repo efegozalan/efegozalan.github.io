@@ -2416,3 +2416,22 @@ Using recursive binary search and merge sort.
 
 ## Reflection
 I learned different searching and sorting algorithms and how recursion works.
+---
+
+# C_U4_P4 CODEHS
+
+
+## 4.14 – Searching Algorithms
+Using linear search to find elements in arrays and ArrayLists.
+
+## 4.15 – Sorting Algorithms
+Using selection sort and insertion sort to organize arrays.
+
+## 4.16 – Recursion
+Using base cases and methods that call themselves.
+
+## 4.17 – Recursive Searching and Sorting
+Using recursive binary search and merge sort.
+
+## Reflection
+I learned how to search and sort data using different algorithms and improved my understanding of recursion.
